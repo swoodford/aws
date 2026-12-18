@@ -25,7 +25,7 @@ This repository is intended to make some of the more difficult DevOps tasks comm
 
 ## Getting Started
 
-### What is the AWS Command Line Interface?
+###Line Interface?
 
 The AWS CLI is an open source tool built on top of the AWS SDK for Python (Boto) that provides commands for interacting with AWS services.
 
